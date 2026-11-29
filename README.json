@@ -18,10 +18,10 @@
                 "language": "Java",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-05T09:38:22Z",
-                "open_issues": 665,
+                "open_issues": 666,
                 "owner": "termux",
                 "repo": "termux-app",
-                "stars": 65917,
+                "stars": 65988,
                 "topics": [
                   "android",
                   "hacktoberfest",
@@ -55,7 +55,7 @@
                 "open_issues": 17,
                 "owner": "MiForge",
                 "repo": "MiTools",
-                "stars": 235,
+                "stars": 237,
                 "topics": [
                   "app",
                   "bootloader",
@@ -87,10 +87,10 @@
                 "language": "Java",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-05T09:38:22Z",
-                "open_issues": 665,
+                "open_issues": 666,
                 "owner": "termux",
                 "repo": "termux-app",
-                "stars": 65917,
+                "stars": 65988,
                 "topics": [
                   "android",
                   "hacktoberfest",
@@ -155,7 +155,7 @@
                 "open_issues": 119,
                 "owner": "francescotescari",
                 "repo": "XiaoMiToolV2",
-                "stars": 756,
+                "stars": 755,
                 "topics": [
                   "adb",
                   "android",
@@ -189,10 +189,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-25T17:22:40Z",
-                "open_issues": 83,
+                "open_issues": 81,
                 "owner": "bkerler",
                 "repo": "mtkclient",
-                "stars": 1620,
+                "stars": 1631,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:20.237Z"
@@ -210,10 +210,10 @@
                 "language": "Python",
                 "license": "GPL-3.0",
                 "last_commit": "2026-11-25T17:22:40Z",
-                "open_issues": 83,
+                "open_issues": 81,
                 "owner": "bkerler",
                 "repo": "mtkclient",
-                "stars": 1620,
+                "stars": 1631,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:56:20.237Z"
@@ -238,10 +238,10 @@
                 "language": "Rust",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-10-25T23:44:45Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "shomykohai",
                 "repo": "penumbra",
-                "stars": 523,
+                "stars": 526,
                 "topics": [
                   "bootloader-unlock",
                   "exploitation",
@@ -275,10 +275,10 @@
                 "language": "Rust",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-10-25T23:44:45Z",
-                "open_issues": 11,
+                "open_issues": 12,
                 "owner": "shomykohai",
                 "repo": "penumbra",
-                "stars": 523,
+                "stars": 526,
                 "topics": [
                   "bootloader-unlock",
                   "exploitation",
@@ -444,7 +444,7 @@
             "open_issues": 8,
             "owner": "zenfyrdev",
             "repo": "bootloader-unlock-wall-of-shame",
-            "stars": 5769,
+            "stars": 5771,
             "topics": [
               "android",
               "bootloader",
@@ -477,7 +477,7 @@
             "open_issues": 8,
             "owner": "zenfyrdev",
             "repo": "bootloader-unlock-wall-of-shame",
-            "stars": 5769,
+            "stars": 5771,
             "topics": [
               "android",
               "bootloader",
@@ -558,7 +558,7 @@
             "open_issues": 3,
             "owner": "MlgmXyysd",
             "repo": "Xiaomi-BootLoader-Questionnaire",
-            "stars": 4181,
+            "stars": 4180,
             "topics": [
               "android",
               "bootloader",
@@ -574,7 +574,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:37:29.842Z",
+    "last_updated": "2026-11-29T17:56:48.223Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome Xiaomi BootLoader Unlock",
@@ -586,7 +586,7 @@
       "open_issues": 1,
       "owner": "topminipie",
       "repo": "awesome-xiaomi-bootloader-unlock",
-      "stars": 338,
+      "stars": 337,
       "topics": [
         "adb",
         "android",
